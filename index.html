@@ -1,0 +1,474 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PowerFit Academia</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            color: #222;
+        }
+
+        header {
+            background-color: #171717;
+            color: white;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        header h1 span {
+            color: #e63939;
+        }
+
+        nav {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #e63939;
+        }
+
+        .inicio {
+            min-height: 300px;
+            background-color: #222;
+            color: white;
+            display: flex;
+            align-items: center;
+            padding: 60px 8%;
+        }
+
+        .inicio div {
+            max-width: 550px;
+        }
+
+        .inicio h2 {
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        .inicio h2 span {
+            color: #ed4242;
+        }
+
+        .inicio p {
+            font-size: 17px;
+            margin-bottom: 25px;
+            line-height: 1.6;
+        }
+
+        .botao {
+            display: inline-block;
+            background-color: #e63939;
+            color: white;
+            padding: 12px 22px;
+            border-radius: 5px;
+            border: none;
+            text-decoration: none;
+            cursor: pointer;
+            font-size: 15px;
+        }
+
+        .botao:hover {
+            background-color: #bd2929;
+        }
+
+        section {
+            padding: 55px 8%;
+        }
+
+        .titulo {
+            text-align: center;
+            margin-bottom: 10px;
+            font-size: 28px;
+        }
+
+        .subtitulo {
+            text-align: center;
+            color: #666;
+            margin-bottom: 30px;
+        }
+
+        .sobre {
+            background-color: white;
+            text-align: center;
+        }
+
+        .sobre p {
+            max-width: 750px;
+            margin: auto;
+            line-height: 1.8;
+            color: #555;
+        }
+
+        .modalidades, .planos, .alunos {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+        }
+
+        .card {
+            background-color: white;
+            padding: 22px;
+            border-radius: 8px;
+            border: 1px solid #ddd;
+            border-bottom: 4px solid #e63939;
+        }
+
+        .card h3 {
+            margin-bottom: 10px;
+            color: #222;
+        }
+
+        .card p {
+            color: #666;
+            line-height: 1.5;
+        }
+
+        .icone {
+            font-size: 30px;
+            margin-bottom: 12px;
+        }
+
+        .planos-area {
+            background-color: #e9e9e9;
+        }
+
+        .preco {
+            font-size: 25px;
+            font-weight: bold;
+            color: #e63939;
+            margin: 15px 0;
+        }
+
+        .contato-area {
+            background-color: white;
+        }
+
+        .formulario {
+            max-width: 650px;
+            margin: auto;
+            background-color: #f4f4f4;
+            padding: 25px;
+            border-radius: 8px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 6px;
+            font-weight: bold;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 16px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-family: Arial, sans-serif;
+        }
+
+        textarea {
+            height: 90px;
+            resize: vertical;
+        }
+
+        #mensagem {
+            margin-top: 15px;
+            color: #25803c;
+            font-weight: bold;
+        }
+
+        .alunos-area {
+            background-color: #f4f4f4;
+        }
+
+        .aluno {
+            background-color: white;
+            padding: 20px;
+            border-radius: 8px;
+            border: 1px solid #ddd;
+        }
+
+        .aluno h3 {
+            color: #e63939;
+            margin-bottom: 10px;
+        }
+
+        .aluno p {
+            margin: 6px 0;
+            color: #555;
+        }
+
+        footer {
+            background-color: #171717;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        footer span {
+            color: #e63939;
+        }
+
+        @media (max-width: 750px) {
+            header {
+                flex-direction: column;
+            }
+
+            nav {
+                justify-content: center;
+            }
+
+            .inicio h2 {
+                font-size: 32px;
+            }
+
+            .modalidades, .planos, .alunos {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>POWER<span>FIT</span></h1>
+
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#modalidades">Modalidades</a>
+            <a href="#planos">Planos</a>
+            <a href="#contato">Contato</a>
+            <a href="#alunos">Interessados</a>
+        </nav>
+    </header>
+
+    <section class="inicio" id="inicio">
+        <div>
+            <h2>SUA MELHOR VERSÃO COMEÇA NA <span>POWERFIT!</span></h2>
+
+            <p>
+                Venha conhecer nossa academia e encontre
+                atividades para cuidar da sua saúde e
+                melhorar sua qualidade de vida.
+            </p>
+
+            <a href="#contato" class="botao">Conheça nossa academia</a>
+        </div>
+    </section>
+
+    <section class="sobre" id="sobre">
+        <h2 class="titulo">Sobre a PowerFit</h2>
+
+        <p>
+            A PowerFit é uma academia criada para oferecer
+            um ambiente agradável, com diferentes modalidades
+            e equipamentos. Nosso objetivo é incentivar a prática
+            de atividades físicas e proporcionar mais qualidade de vida.
+        </p>
+    </section>
+
+    <section id="modalidades">
+        <h2 class="titulo">Nossas modalidades</h2>
+        <p class="subtitulo">Confira as atividades disponíveis na academia.</p>
+
+        <div class="modalidades">
+
+            <div class="card">
+                <div class="icone">🏋️</div>
+                <h3>Musculação</h3>
+                <p>Exercícios com pesos e equipamentos.</p>
+            </div>
+
+            <div class="card">
+                <div class="icone">🚴</div>
+                <h3>Bike Indoor</h3>
+                <p>Aulas de bicicleta com atividades em grupo.</p>
+            </div>
+
+            <div class="card">
+                <div class="icone">🧘</div>
+                <h3>Alongamento</h3>
+                <p>Exercícios para trabalhar a flexibilidade.</p>
+            </div>
+
+            <div class="card">
+                <div class="icone">🤸</div>
+                <h3>Pilates</h3>
+                <p>Atividades para trabalhar postura e equilíbrio.</p>
+            </div>
+
+            <div class="card">
+                <div class="icone">💪</div>
+                <h3>Treinamento Funcional</h3>
+                <p>Exercícios com diferentes movimentos do corpo.</p>
+            </div>
+
+            <div class="card">
+                <div class="icone">💃</div>
+                <h3>Dança</h3>
+                <p>Aulas de dança para movimentar o corpo.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="planos-area" id="planos">
+        <h2 class="titulo">Nossos planos</h2>
+        <p class="subtitulo">Escolha o plano ideal para começar.</p>
+
+        <div class="planos">
+
+            <div class="card">
+                <h3>Plano Mensal</h3>
+                <div class="preco">R$ 89,90</div>
+                <p>Acesso à musculação durante um mês.</p>
+            </div>
+
+            <div class="card">
+                <h3>Plano Trimestral</h3>
+                <div class="preco">R$ 79,90</div>
+                <p>Plano de três meses com valor especial por mês.</p>
+            </div>
+
+            <div class="card">
+                <h3>Plano Completo</h3>
+                <div class="preco">R$ 119,90</div>
+                <p>Acesso à musculação e às aulas coletivas.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="contato-area" id="contato">
+        <h2 class="titulo">Entre em contato</h2>
+        <p class="subtitulo">Preencha seus dados para demonstrar interesse.</p>
+
+        <form class="formulario" id="formulario">
+
+            <label for="nome">Nome:</label>
+            <input type="text" id="nome" placeholder="Digite seu nome" required>
+
+            <label for="email">E-mail:</label>
+            <input type="email" id="email" placeholder="Digite seu e-mail" required>
+
+            <label for="atividade">Modalidade de interesse:</label>
+
+            <select id="atividade" required>
+                <option value="">Selecione uma modalidade</option>
+                <option>Musculação</option>
+                <option>Bike Indoor</option>
+                <option>Alongamento</option>
+                <option>Pilates</option>
+                <option>Treinamento Funcional</option>
+                <option>Dança</option>
+            </select>
+
+            <label for="mensagemTexto">Mensagem:</label>
+            <textarea id="mensagemTexto" placeholder="Digite sua mensagem"></textarea>
+
+            <button type="submit" class="botao">Enviar contato</button>
+
+            <p id="mensagem"></p>
+
+        </form>
+    </section>
+
+    <section class="alunos-area" id="alunos">
+        <h2 class="titulo">Pessoas interessadas</h2>
+        <p class="subtitulo">Confira algumas pessoas que entraram em contato com a PowerFit.</p>
+
+        <div class="alunos">
+
+            <div class="aluno">
+                <h3>Ana Souza</h3>
+                <p>Interesse: Musculação</p>
+                <p>E-mail: ana@email.com</p>
+            </div>
+
+            <div class="aluno">
+                <h3>Lucas Oliveira</h3>
+                <p>Interesse: Bike Indoor</p>
+                <p>E-mail: lucas@email.com</p>
+            </div>
+
+            <div class="aluno">
+                <h3>Mariana Costa</h3>
+                <p>Interesse: Alongamento</p>
+                <p>E-mail: mariana@email.com</p>
+            </div>
+
+            <div class="aluno">
+                <h3>Pedro Santos</h3>
+                <p>Interesse: Musculação</p>
+                <p>E-mail: pedro@email.com</p>
+            </div>
+
+            <div class="aluno">
+                <h3>Juliana Martins</h3>
+                <p>Interesse: Pilates</p>
+                <p>E-mail: juliana@email.com</p>
+            </div>
+
+            <div class="aluno">
+                <h3>Gabriel Lima</h3>
+                <p>Interesse: Treinamento Funcional</p>
+                <p>E-mail: gabriel@email.com</p>
+            </div>
+
+        </div>
+
+        <p style="text-align:center; margin-top:20px; color:#666;">
+            Dados fictícios para demonstração.
+        </p>
+    </section>
+
+    <footer>
+        <h3>POWER<span>FIT</span> ACADEMIA</h3>
+        <p>Cuide da sua saúde e movimente sua vida!</p>
+        <p>© 2026 - Todos os direitos reservados.</p>
+    </footer>
+
+    <script>
+        const formulario = document.getElementById("formulario");
+
+        formulario.addEventListener("submit", function(event) {
+            event.preventDefault();
+
+            const nome = document.getElementById("nome").value;
+
+            document.getElementById("mensagem").textContent =
+                "Obrigado pelo contato, " + nome + "!";
+
+            formulario.reset();
+        });
+    </script>
+
+</body>
+</html>
+>
+
